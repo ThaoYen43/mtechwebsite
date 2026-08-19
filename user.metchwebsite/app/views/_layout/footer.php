@@ -60,9 +60,12 @@ $companyInfo = [
                                 <p style="font-size: 14px; line-height: 1.6; margin: 0; margin-bottom: 12px;">
                                     <i class="fa fa-map-marker"></i> <strong>Địa chỉ đăng ký kinh doanh:</strong> Số 8, ngõ 151, phố Định Công, Phường Định Công, Quận Hoàng Mai, TP. Hà Nội
                                 </p>
+                                <p style="font-size: 14px; line-height: 1.6; margin: 0; margin-bottom: 12px;">
+                                    <i class="fa fa-phone"></i> <?php echo htmlspecialchars($companyInfo['phone']); ?>
+                                </p>
                                 <p style="font-size: 14px; line-height: 1.6; margin: 0;">
-                                    <i class="fa fa-phone"></i> <?php echo htmlspecialchars($companyInfo['phone']); ?><br>
-                                    <i class="fa fa-envelope"></i> <?php echo htmlspecialchars($companyInfo['email']); ?>
+                                    <i class="fa fa-envelope"></i><br>
+                                    <?php echo htmlspecialchars($companyInfo['email']); ?>
                                 </p>
                             </div>
                         </div>
